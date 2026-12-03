@@ -1,0 +1,3 @@
+2 finding(s):
+- [high] statement 1: wildcard action grants broad permissions (fix: List only the actions the principal needs, such as s3:GetObject, instead of s3:* or *.)
+- [medium] policy: no statement denies requests that are not sent over TLS (fix: Add a Deny statement with Principal * for requests where aws:SecureTransport is false, covering the actions and resources of every public or wildcard Allow.)

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: s3-bucket-policy-validator
+abstract: "cloud misconfig checks"
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/s3-bucket-policy-validator
